@@ -1,0 +1,15 @@
+Some API does'nt accept custom url scheme (ex: myapp://) into callback URL (ex: Linkedin oauth v2), only http is accepted
+
+# Two solutions
+## HTTP Redirect
+Use an URL with http scheme, which redirect to your custom one  
+
+The demo use a web app for 'oauth-swift' URL scheme : 
+http://oauthswift.herokuapp.com/callback/{path?query} which redirect to oauth-swift://oauth-callback/{path?query}
+
+For security reason the webserver must be your own
+
+## Handle a specific URL into delegate
+Use an internal webview (UIWebView, WKWebView, ..) 
+ - by setting a controller as oauthswift.authorize_url_handler to load web pages into the webview
+ - by implementing a web view delegate (UIWebViewDelegate, WKNavigationDelegate, ..) to handle the callback url and call OAuth?Swift.handleOpenURL(url)
