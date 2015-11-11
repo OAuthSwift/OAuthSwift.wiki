@@ -1,6 +1,6 @@
 Welcome to the OAuthSwift wiki!
 
-## API
+## Services
 - [[Uber]]
 
 ## Specific case
