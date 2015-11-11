@@ -1,5 +1,7 @@
 Welcome to the OAuthSwift wiki!
 
+[Cocoadocs](http://cocoadocs.org/docsets/OAuthSwift)
+
 ## Services
 - [[Uber]]
 
