@@ -3,6 +3,9 @@ Welcome to the OAuthSwift wiki!
 ## Services
 - [[Uber]]
 
+## How to
+- [[Store credential]]
+
 ## Specific case
 - [[API with only HTTP scheme into callback URL]]
 - [[Work with application extension]]
