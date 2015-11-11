@@ -7,6 +7,8 @@ Use an URL with http scheme, which redirect to your custom one
 The demo use a web app for 'oauth-swift' URL scheme : 
 http://oauthswift.herokuapp.com/callback/{path?query} which redirect to oauth-swift://oauth-callback/{path?query}
 
+Code could be found here https://github.com/dongri/oauthswift.herokuapp.com
+
 For security reason the webserver must be your own
 
 ## Handle a specific URL into delegate
