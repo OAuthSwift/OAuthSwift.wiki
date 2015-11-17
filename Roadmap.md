@@ -1,0 +1,25 @@
+# Roadmap
+
+## 0.4.7
+- [x] Add TVOS support
+- [x] Add unit tests
+- [x] Add contributing guide
+- [x] Merge OSX and iOS demo code
+- [x] Add Gitter service into demo
+- [x] Fix #129 Allow to use in app extension
+- [x] Fix #142 on signature if url contains query parameters (@pculligan)
+- [x] Fix #140 and some errors if service return no data or no token (@pculligan, @srna, @mikeMTOL)
+- [ ] Regression testing (on Fix)
+- [ ] git tag 
+- [ ] pod trunk push 
+
+## 0.4.8
+
+## Next release
+- TravisCI, test coverage
+- More unit tests
+- Test automatically some services
+
+## More
+- [Trello Board](https://trello.com/b/VP2bTu4f/oauthswift)
+- [![Join the chat at https://gitter.im/dongri/OAuthSwift](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/dongri/OAuthSwift?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
