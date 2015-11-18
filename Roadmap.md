@@ -5,16 +5,17 @@
 - [x] Add unit tests
 - [x] Add contributing guide
 - [x] Merge OSX and iOS demo code
-- [x] Add Gitter service into demo
+  - [x] Change the way to configure demo app consumer key and secret [[Demo-application]]
+  - [x] Add Gitter service into demo
 - [x] Fix #129 Allow to use in app extension
 - [x] Fix #142 on signature if url contains query parameters (@pculligan)
 - [x] Fix #140 and some errors if service return no data or no token (@pculligan, @srna, @mikeMTOL)
-- [ ] Fix #139 grant type password (for FitBit)
 - [ ] Regression testing (on Fix)
 - [ ] git tag 
 - [ ] pod trunk push 
 
 ## 0.4.8
+- [ ] Fix #139 header basic password (for FitBit)
 
 ## Next release
 - TravisCI, test coverage
