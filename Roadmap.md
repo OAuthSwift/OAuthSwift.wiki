@@ -9,6 +9,7 @@
 - [x] Fix #129 Allow to use in app extension
 - [x] Fix #142 on signature if url contains query parameters (@pculligan)
 - [x] Fix #140 and some errors if service return no data or no token (@pculligan, @srna, @mikeMTOL)
+- [ ] Fix #139 grant type password (for FitBit)
 - [ ] Regression testing (on Fix)
 - [ ] git tag 
 - [ ] pod trunk push 
