@@ -12,12 +12,12 @@
 - [x] Fix #129 Allow to use in app extension
 - [x] Fix #142 on signature if url contains query parameters (@pculligan)
 - [x] Fix #140 and some errors if service return no data or no token (@pculligan, @srna, @mikeMTOL)
+- [x] Fix #139 header basic password (for FitBit OAuth2)
 - [ ] Regression testing (on Fix)
 - [ ] git tag 
 - [ ] pod trunk push 
 
 ## 0.4.8
-- [ ] Fix #139 header basic password (for FitBit)
 
 ## Next release
 - TravisCI, test coverage
