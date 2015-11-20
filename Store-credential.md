@@ -5,7 +5,9 @@ You can store the two `String` attributes (`oauth.client.credential.` `oauth_tok
 You can store it into keychain, coredata, sql database, etc...
 
 ## Keychain
-### With [Prephirences](https://github.com/phimage/Prephirences)
+You can use one of the framework [about keychain](https://github.com/matteocrippa/awesome-swift#security)
+
+### Sample code with [Prephirences](https://github.com/phimage/Prephirences)
 ```swift
 let keychain = KeychainPreferences.sharedInstance
 // each element
