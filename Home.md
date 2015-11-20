@@ -2,9 +2,10 @@ Welcome to the OAuthSwift wiki!
 
 You can see generated documentation at [Cocoadocs](http://cocoadocs.org/docsets/OAuthSwift)
 
-[[Roadmap]]
+- [[Roadmap]]
+- [[Demo application]] setup
 
-## Services
+## Service providers
 - [[Uber]]
 
 ## How to
@@ -18,3 +19,4 @@ You can see generated documentation at [Cocoadocs](http://cocoadocs.org/docsets/
 - http://oauth.net/core/1.0a/
 - http://oauth.net/2/
 - http://oauthbible.com/
+- https://en.wikipedia.org/wiki/List_of_OAuth_providers
