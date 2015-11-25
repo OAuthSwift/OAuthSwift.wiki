@@ -7,13 +7,14 @@
 - [x] `SafariURLHandler` to handle URL into a `SFSafariViewController`
 - [x] Merge OSX and iOS demo code
   - [x] Change the way to configure demo app consumer key and secret [[Demo-application]]
-  - [x] Add Gitter service into demo
+  - [x] Add Gitter & Facebook service into demo
 - [x] Fix initialisation from stored token by setting OAuth version at object init
-- [x] Fix #129 Allow to use in app extension
+- [x] Fix #129 Allow to use in application extension
 - [x] Fix #142 on signature if url contains query parameters (@pculligan)
 - [x] Fix #140 and some errors if service return no data or no token (@pculligan, @srna, @mikeMTOL)
 - [x] Fix #139 header basic password (for FitBit OAuth2)
-- [ ] Regression testing (on Fix)
+- [x] Fix #80 allow to specify header to POST Json data and fix OAuth1 signature
+- [ ] Regression testing
 - [ ] git tag 
 - [ ] pod trunk push 
 
