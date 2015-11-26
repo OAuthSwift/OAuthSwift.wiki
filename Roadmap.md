@@ -14,6 +14,7 @@
 - [x] Fix #140 and some errors if service return no data or no token (@pculligan, @srna, @mikeMTOL)
 - [x] Fix #139 header basic password (for FitBit OAuth2)
 - [x] Fix #80 allow to specify header to POST Json data and fix OAuth1 signature
+- [ ] Add test on oauth1 signatures
 - [ ] Regression testing
 - [ ] git tag 
 - [ ] pod trunk push 
@@ -26,5 +27,5 @@
 - Test automatically some services
 
 ## More
-- [Trello Board](https://trello.com/b/VP2bTu4f/oauthswift)
+- [Trello Board](https://trello.com/b/VP2bTu4f/oauthswift) *(New to Trello, please register [using this link](https://trello.com/ericmarchand3/recommend) )*
 - [![Join the chat at https://gitter.im/dongri/OAuthSwift](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/dongri/OAuthSwift?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
