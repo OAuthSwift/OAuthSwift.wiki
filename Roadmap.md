@@ -16,9 +16,9 @@
 - [x] Fix #80 allow to specify header to POST Json data and fix OAuth1 signature
 - [x] Fix OAuth2 Authorization header if no token (#151 @gufo)
 - [x] Add test on oauth1 signatures
-- [ ] Regression testing
-- [ ] git tag 
-- [ ] pod trunk push 
+- [x] Regression testing
+- [x] git tag 
+- [x] pod trunk push 
 
 ## 0.4.9
 
