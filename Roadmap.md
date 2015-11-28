@@ -1,6 +1,6 @@
 # Roadmap
 
-## 0.4.7
+## 0.4.8 (0.4.7)
 - [x] Add TVOS support
 - [x] Add unit tests
 - [x] Add contributing guide
@@ -20,7 +20,7 @@
 - [ ] git tag 
 - [ ] pod trunk push 
 
-## 0.4.8
+## 0.4.9
 
 ## Next release
 - TravisCI, test coverage
