@@ -1,4 +1,6 @@
-Welcome to the OAuthSwift wiki!
+<p align="center">
+  <img src="https://github.com/dongri/OAuthSwift/blob/master/Assets/OAuthSwift-icon.png" alt="OAuthSwift"/>
+</p>
 
 You can see generated documentation at [Cocoadocs](http://cocoadocs.org/docsets/OAuthSwift)
 
@@ -10,6 +12,7 @@ You can see generated documentation at [Cocoadocs](http://cocoadocs.org/docsets/
 
 ## How to
 - [[Store credential]]
+- [[OAuth 2.0 Token Revocation]]
 
 ## Specific case
 - [[API with only HTTP scheme into callback URL]]
