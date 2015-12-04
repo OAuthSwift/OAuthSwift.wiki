@@ -1,6 +1,6 @@
 # Roadmap
 
-## 0.4.8 (0.4.7)
+## 0.4.8 (0.4.7 skipped)
 - [x] Add TVOS support
 - [x] Add unit tests
 - [x] Add contributing guide
@@ -20,11 +20,17 @@
 - [x] git tag 
 - [x] pod trunk push 
 
-## 0.4.9
-- [x] fix #81: add parameters to OAuth1 callback (you must change `credential, response in` by `credential, response, parameters in` or `credential, response, _ in` )  (@quangbuule)
+## 0.5.0
+- [x] fix #81: add parameters to OAuth1 callback   (@quangbuule)
 - [x] Add WatchOS support
 - [x] Fix TVOS compilation target
-- [ ] Factorize code
+- [x] Factorize code
+
+Upgrade your code after updating :
+- For OAuth1
+  - you must change into the callback `credential, response in` by `credential, response, parameters in` or `credential, response, _ in` 
+  - `response` into callback could now be nil
+- `OAuth1Swift.handleOpenURL(url:)` & `OAuth2Swift.handleOpenURL(url:)` are replaced by `OAuthSwift.handleOpenURL(url:)`
 
 ## Next release
 - TravisCI, test coverage
