@@ -22,6 +22,9 @@
 
 ## 0.4.9
 - [x] fix #81: add parameters to OAuth1 callback (you must change `credential, response in` by `credential, response, parameters in` or `credential, response, _ in` )  (@quangbuule)
+- [x] Add WatchOS support
+- [x] Fix TVOS compilation target
+- [ ] Factorize code
 
 ## Next release
 - TravisCI, test coverage
