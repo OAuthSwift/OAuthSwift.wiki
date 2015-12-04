@@ -26,7 +26,7 @@
 - [x] Fix TVOS compilation target
 - [x] Factorize code
 
-Upgrade your code after updating :
+Edit your code after updating :
 - For OAuth1
   - you must change into the callback `credential, response in` by `credential, response, parameters in` or `credential, response, _ in` 
   - `response` into callback could now be nil
