@@ -13,6 +13,7 @@ You can see generated documentation at [Cocoadocs](http://cocoadocs.org/docsets/
 ## How to
 - [[Store credential]]
 - [[OAuth 2.0 Token Revocation]]
+- [[OAuth 2.0 Token Expiration]]
 
 ## Specific case
 - [[API with only HTTP scheme into callback URL]]
