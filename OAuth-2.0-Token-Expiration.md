@@ -1,3 +1,8 @@
+# Expires In Definition
+
+The OAuth 2.0 standard, RFC 6749, defines the expires_in field as the number of seconds to expiration. You can store it and check it before doing request to have less failure.
+
+# Manage failure
 It is important to be able to detect the difference between generic errors and errors due to an expired token.
 
 If and only if the token is expired starts a new flow to obtain a new valid token or use refresh token.
@@ -18,3 +23,5 @@ WWW-Authenticate: OAuth "Facebook Platform" "invalid_token"
     "Error validating access token: Session has expired 
     at unix time 1334415600. The current unix time is 1334822619.
 ```
+or Error 467 Invalid access token 
+https://developers.facebook.com/docs/graph-api/using-graph-api/v2.3#errors
