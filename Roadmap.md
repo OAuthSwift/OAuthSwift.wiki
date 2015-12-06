@@ -1,5 +1,7 @@
 # Roadmap
 
+Do not hesitate to contribute via issue or better PR.
+
 ## 0.4.8 (0.4.7 skipped)
 - [x] Add TVOS support
 - [x] Add unit tests
@@ -37,6 +39,7 @@ Edit your code after updating :
 - More unit tests
 - Test automatically some services
 - Demo : ask user consumer key and secret is not defined
+- linux compatibility
 
 ## More
 - [Trello Board](https://trello.com/b/VP2bTu4f/oauthswift) *(New to Trello, please register [using this link](https://trello.com/ericmarchand3/recommend) )*
