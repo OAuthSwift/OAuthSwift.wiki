@@ -23,9 +23,13 @@ Do not hesitate to contribute via issue or better PR.
 - [x] pod trunk push 
 
 ## 0.5.0
+- [x] Fix TVOS compilation target
+- [x] Fix JSON parsing to get access token when there is one parameter with only number
+- [x] Fix presentation of `OAuthWebViewController` by choosing the good parent view controller
+
 - [x] fix #81: add parameters to OAuth1 callback   (@quangbuule)
 - [x] Add WatchOS support
-- [x] Fix TVOS compilation target
+- [x] Allow to change dispatch queue used by HTTP request
 - [x] Factorize code
 
 Edit your code after updating :
