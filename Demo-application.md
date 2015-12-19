@@ -31,10 +31,4 @@ in `doAuthService` `switch service` add a case for your service
  case "ServiceName":
      doOAuthServiceName(parameters)
 ```
-Then create your `doOAuthServiceName` function after the last one. Take inspiration from other service
-
-### Edit OAuthSwiftDemo/AppDelegate.swift
-Add your service into `applicationHandleOpenURL` according to protocol version
-```swift
-|| url.path!.hasPrefix("/servicename")
-```
+Then create your `doOAuthServiceName` function after the last one. Take inspiration from other service.
