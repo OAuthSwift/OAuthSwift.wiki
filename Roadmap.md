@@ -3,7 +3,7 @@
 Do not hesitate to contribute via issue or better PR.
 
 ## 0.4.8 (0.4.7 skipped)
-- [x] Add TVOS support (oauth could not be supported really, no webview)
+- [x] Add TVOS support (oauth could not be supported really, no webview without prohibited code for the store)
 - [x] Add unit tests
 - [x] Add contributing guide
 - [x] `SafariURLHandler` to handle URL into a `SFSafariViewController`
@@ -28,13 +28,13 @@ Do not hesitate to contribute via issue or better PR.
 - [x] Fix presentation of `OAuthWebViewController` by choosing the good parent view controller
 
 - [x] fix #81: add parameters to OAuth1 callback   (@quangbuule)
-- [x] Add WatchOS support
+- [x] Add WatchOS support (as a proof of concept)
 - [x] Allow to change dispatch queue used by HTTP request
 - [x] Factorize code
 
 Edit your code after updating :
 - For OAuth1
-  - you must change into the callback `credential, response in` by `credential, response, parameters in` or `credential, response, _ in` 
+  - you must change the callback `credential, response in` by `credential, response, parameters in` or `credential, response, _ in` 
   - `response` into callback could now be nil
 - `OAuth1Swift.handleOpenURL(url:)` & `OAuth2Swift.handleOpenURL(url:)` are replaced by `OAuthSwift.handleOpenURL(url:)`
 
