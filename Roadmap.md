@@ -3,7 +3,7 @@
 Do not hesitate to contribute via issue or better PR.
 
 ## 0.4.8 (0.4.7 skipped)
-- [x] Add TVOS support
+- [x] Add TVOS support (oauth could not be supported really, no webview)
 - [x] Add unit tests
 - [x] Add contributing guide
 - [x] `SafariURLHandler` to handle URL into a `SFSafariViewController`
