@@ -5,7 +5,7 @@ The OAuth 2.0 standard, RFC 6749, defines the expires_in field as the number of 
 # Manage failure
 It is important to be able to detect the difference between generic errors and errors due to an expired token.
 
-If and only if the token is expired starts a new flow to obtain a new valid token or use refresh token.
+If and only if the token is expired, use a refresh token or start a new flow to obtain a new valid token
 
 For the bearer tokens, used by OAuthSwift framework, an expired token will result in the following HTTP response for oauth provider that follow the rfc:
 ```
