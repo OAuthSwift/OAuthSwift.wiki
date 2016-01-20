@@ -14,4 +14,4 @@ For security reason the webserver must be your own
 ## Handle a specific URL into delegate
 Use an internal webview (UIWebView, WKWebView, ..) 
  - by setting a controller as oauthswift.authorize_url_handler to load web pages into the webview
- - by implementing a web view delegate (UIWebViewDelegate, WKNavigationDelegate, ..) to handle the callback url and call OAuth?Swift.handleOpenURL(url)
+ - by implementing a web view delegate (UIWebViewDelegate, WKNavigationDelegate, ..) to handle the callback url and call OAuthSwift.handleOpenURL(url)
