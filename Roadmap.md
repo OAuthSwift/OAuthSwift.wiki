@@ -38,7 +38,7 @@ Edit your code after updating :
   - `response` into callback could now be nil
 - `OAuth1Swift.handleOpenURL(url:)` & `OAuth2Swift.handleOpenURL(url:)` are replaced by `OAuthSwift.handleOpenURL(url:)`
 
-## Next release
+## Idea for next release?
 - TravisCI, test coverage
 - More unit tests
 - Test automatically some services
