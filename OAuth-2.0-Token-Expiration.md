@@ -2,7 +2,7 @@
 
 The OAuth 2.0 standard, RFC 6749, defines the expires_in field as the number of seconds to expiration. You can store it and check it before doing request to have less failure.
 
-Edit: see PR #209, stored automatically
+Edit: see PR #209, stored automatically ;PR #219
 
 # Manage failure
 It is important to be able to detect the difference between generic errors and errors due to an expired token.
