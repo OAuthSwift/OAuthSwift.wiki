@@ -14,6 +14,7 @@ You can see generated documentation at [Cocoadocs](http://cocoadocs.org/docsets/
 - [[Store credential]]
 - [[OAuth 2.0 Token Revocation]]
 - [[OAuth 2.0 Token Expiration]]
+- [[Logout]]
 
 ## Specific case
 - [[API with only HTTP scheme into callback URL]]
