@@ -9,6 +9,7 @@ You can see generated documentation at [Cocoadocs](http://cocoadocs.org/docsets/
 
 ## Service providers
 - [[Uber]]
+- [[Instagram]]
 
 ## How to
 - [[Store credential]]
