@@ -11,6 +11,8 @@ Code could be found here https://github.com/dongri/oauthswift.herokuapp.com
 
 For security reason the webserver must be your own
 
+:warning: for provider which use fragment to send token this could failed (ex: instagram), because fragment is not send to server
+
 ## Handle a specific URL into delegate
 Use an internal webview (UIWebView, WKWebView, ..) 
  - by setting a controller as oauthswift.authorize_url_handler to load web pages into the webview
