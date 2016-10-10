@@ -31,33 +31,15 @@ https://developers.facebook.com/docs/graph-api/using-graph-api/v2.3#errors
 ## With OAuthSwift
 
 ```swift
- oauth.client.get("www.example.com",
-            success: {
-                data, response in
-                XCTFail("\(data).")
-            }, failure: { error in
-              if error.isExpireToken {
-                 // reconnect
-              } 
-        })
-
-extension NSError {
-
- var isExpireToken: Bool {
-   if self.code == 401 {
-      // if error.localizedDescription.rangeOfString("a string like token invalid") != nil
-      // or parse headers
-      if let reponseHeaders = error.userInfo["Response-Headers"] as? [String:String],
-            authenticateHeader = reponseHeaders["WWW-Authenticate"] ?? reponseHeaders["Www-Authenticate"] {
-            // you can split authenticateHeader to find "error"
-            let headerDictionary = authenticateHeader.headerDictionary
-            if let error = headerDictionary["error"] where error == "invalid_token" {
-               return true
-            }
-      }
-   }
-   return false
- }
-
-}
+oauth.client.get(
+  "www.example.com",
+  success: { data, response in
+    
+  }, 
+  failure: { error in
+    if case .tokenExpired = error {
+       // reconnect, `renewAccessToken`(oauth 2)     
+    } 
+  }
+)
 ```
