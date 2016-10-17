@@ -1,4 +1,4 @@
-# Roadmap
+# Roadmap (deprecated: see millestone)
 
 Do not hesitate to contribute via issue or better PR.
 
@@ -38,11 +38,14 @@ Edit your code after updating :
   - `response` into callback could now be nil
 - `OAuth1Swift.handleOpenURL(url:)` & `OAuth2Swift.handleOpenURL(url:)` are replaced by `OAuthSwift.handleOpenURL(url:)`
 
+## 1.0.0
+- [x] Demo : ask user consumer key and secret is not defined
+- [x] More unit tests
+- [x] swift 3
+
 ## Idea for next release?
 - TravisCI, test coverage
-- More unit tests
 - Test automatically some services
-- Demo : ask user consumer key and secret is not defined
 - linux compatibility
 
 ## More
