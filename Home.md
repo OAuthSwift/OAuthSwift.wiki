@@ -4,7 +4,7 @@
 
 You can see generated documentation at [Cocoadocs](http://cocoadocs.org/docsets/OAuthSwift)
 
-- [[Roadmap]]
+- [[Roadmap]] (deprecated)
 - [[Demo application]] setup
 
 ## Service providers
