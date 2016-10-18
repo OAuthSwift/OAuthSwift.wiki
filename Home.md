@@ -20,6 +20,7 @@ You can see generated documentation at [Cocoadocs](http://cocoadocs.org/docsets/
 ## Specific case
 - [[API with only HTTP scheme into callback URL]]
 - [[Work with application extension]]
+- [[App Transport Security]]
 
 ## External link
 - http://oauth.net/core/1.0a/
