@@ -7,6 +7,7 @@ For each provider, you’ll need to add specifics schemes to your list of allowe
 - For Facebook: `fbauth2`, `fb<APP_KEY>`
 
 Open your YourApp-Info.plist file and add the key, LSApplicationQueriesSchemes.
+
 Under LSApplicationQueriesSchemes, add a new item with the value dbapi-2(resp. fbauth2)
 It should look like this in the source code for your Info.plist file:
 ```xml
@@ -50,7 +51,8 @@ func application(_ app: UIApplication, open url: URL, options: [UIApplicationOpe
 
 ⚠️ For dropbox the callback does not match what OAuthSwift/OAuth expectations though - it is almost more closely appears like an OAuth v1 response with oauth_token_secret being the important value:
 db-<APP_KEY>://1/connect?oauth_token_secret=<MY_SECRET>&state=oauth2%3A<NONCE>&uid=<DROPBOX_USER_ID>&oauth_token=oauth2%3A (Note that the %3A is just : url encoded.)
+
 So you would need to either rewrite the url query before passing it into OAuthSwift.handle(url: url), ie. change oauth_token_secret by code
 
 ## Special Thanks
-[@mikegray](https://github.com/mikegray) for #300 and words
+[@mikegray](https://github.com/mikegray) for [#300](https://github.com/OAuthSwift/OAuthSwift/issues/300) and words
