@@ -17,3 +17,20 @@ For security reason the webserver must be your own
 Use an internal webview (UIWebView, WKWebView, ..) 
  - by setting a controller as oauthswift.authorize_url_handler to load web pages into the webview
  - by implementing a web view delegate (UIWebViewDelegate, WKNavigationDelegate, ..) to handle the callback url and call OAuthSwift.handleOpenURL(url)
+ 
+Example:
+```swift
+extension WebViewController: UIWebViewDelegate {
+func webView(_ webView: UIWebView, shouldStartLoadWith request: URLRequest, navigationType: UIWebViewNavigationType) -> Bool {
+
+            let urlString = request.url!.absoluteString
+            let redirectUri = "YOUR_URL"
+            if let _ =  urlString.range(of: "\(redirectUri)?code=") {
+                OAuthSwift.handle(url: request.url!)
+                self.dismissWebViewController()
+            }
+            return true
+        }
+}
+
+```
