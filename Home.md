@@ -16,6 +16,7 @@ You can see generated documentation at [Cocoadocs](http://cocoadocs.org/docsets/
 - [[OAuth 2.0 Token Revocation]]
 - [[OAuth 2.0 Token Expiration]]
 - [[Logout]]
+- [Interpreting Error Codes](https://github.com/OAuthSwift/OAuthSwift/blob/master/Sources/OAuthSwiftError.swift)
 
 ## Specific case
 - [[API with only HTTP scheme into callback URL]]
