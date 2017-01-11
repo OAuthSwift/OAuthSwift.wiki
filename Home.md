@@ -23,6 +23,7 @@ You can see generated documentation at [Cocoadocs](http://cocoadocs.org/docsets/
 - [[Work with application extension]]
 - [[App Transport Security]]
 - [[Authenticate with Native Applications]]
+- [[Custom authentication headers]]
 
 ## External link
 - http://oauth.net/core/1.0a/
