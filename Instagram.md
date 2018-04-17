@@ -1,4 +1,4 @@
-[Authentification doc](https://www.instagram.com/developer/authentication/)
+[Authentication doc](https://www.instagram.com/developer/authentication/)
 - Instagram works only with the http callback URL: [[API with only HTTP scheme into callback URL]]
 - Using "Client-Side (Implicit) Authentication"
   - You must use responseType "token"
