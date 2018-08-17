@@ -1,6 +1,6 @@
 # Expires In Definition
 
-The OAuth 2.0 standard, RFC 6749, defines the expires_in field as the number of seconds to expiration.
+The OAuth 2.0 standard, RFC 6749, defines the `expires_in` field as the number of seconds to expiration.
 
 # Manage failure
 It is important to be able to detect the difference between generic errors and errors due to an expired token.
