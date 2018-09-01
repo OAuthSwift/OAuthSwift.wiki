@@ -24,6 +24,7 @@ You can see generated documentation at [Cocoadocs](http://cocoadocs.org/docsets/
 - [[App Transport Security]]
 - [[Authenticate with Native Applications]]
 - [[Custom authentication headers]]
+- [[Errors]]
 
 ## External link
 - http://oauth.net/core/1.0a/
