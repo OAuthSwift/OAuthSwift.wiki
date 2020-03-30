@@ -13,7 +13,7 @@ let oauthswift = OAuth2Swift(
     responseType:   "code",
     contentType:    "multipart/form-data"
 )
-let state: String = generateStateWithLength(20) as String
+let state: String = generateState(withLength: 20) as String
 let redirectURL = "https://oauthswift.herokuapp.com/callback/uber".stringByAddingPercentEncodingWithAllowedCharacters(.URLHostAllowedCharacterSet())
 oauthswift.authorizeWithCallbackURL( NSURL(string: redirectURL!)!, scope: "profile", state: state, success: {
     credential, response, parameters in
