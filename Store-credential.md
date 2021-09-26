@@ -29,6 +29,6 @@ if let credential = keychain["the_credential_key", .Archive] as? OAuthSwiftCrede
 
 # Inject loaded token
 ```swift
-oauth.client.credential.oauth_token = {your stored token}
-oauth.client.credential.oauth_token_secret = {your stored secret token}
+oauth.client.credential.oauthToken = {your stored token}
+oauth.client.credential.oauthToken_secret = {your stored secret token}
 ```
